@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://francescomaiale.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>New preprint on phase memory in synchronized networks</title>
+      <link>https://francescomaiale.github.io/updates/#phase-memory-network-preprint-2026-12-01</link>
+      <guid isPermaLink="true">https://francescomaiale.github.io/updates/#phase-memory-network-preprint-2026-12-01</guid>
+      <description>&lt;p&gt;A small kick to one oscillator can leave a lasting phase shift across a synchronized network. The preprint connects the size of that shift to a random walk and studies how long the network remembers where the kick occurred.&lt;/p&gt;&lt;p&gt;&lt;a href="https://francescomaiale.github.io/research/#phase-memory-synchronized-networks-2026"&gt;Explore this update&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Research</category>
+    </item>
+    <item>
       <title>New preprint on higher-order rectifiability in Carnot groups</title>
       <link>https://francescomaiale.github.io/updates/#carnot-higher-rectifiability-2026-11-24</link>
       <guid isPermaLink="true">https://francescomaiale.github.io/updates/#carnot-higher-rectifiability-2026-11-24</guid>
